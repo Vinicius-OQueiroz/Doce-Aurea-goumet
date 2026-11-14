@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Doce Áurea Gourmet | Chocotones Artesanais</title>
+  <meta name="description" content="Chocotones artesanais de Natal: Tradicional, Ninho Trufado, Nutella Trufado, Pistache e Kinder Bueno.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,700;1,500;1,700&family=Nunito+Sans:wght@400;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <header class="topo">
+    <a href="#inicio" class="marca">Doce Áurea <small>Gourmet</small></a>
+    <button class="menu-botao" id="menuBotao" aria-label="Abrir menu" aria-expanded="false" aria-controls="menu">
+      <span></span><span></span><span></span>
+    </button>
+    <nav class="menu" id="menu">
+      <a href="#sabores">Cardápio</a>
+      <a href="#encomendas">Informações</a>
+      <a href="#contato" class="menu-cta">Peça já</a>
+      <button class="carrinho-botao" id="carrinhoBotao" aria-label="Abrir carrinho">
+       <svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+       <path d="M3 4h2l2.4 11.2a1 1 0 0 0 1 .8h8.8a1 1 0 0 0 1-.8L20 8H6.2"/>
+      <circle cx="9.5" cy="20" r="1.2"/><circle cx="17" cy="20" r="1.2"/>
+      </svg>
+      <span class="carrinho-contador" id="carrinhoContador">0</span>
+      </button>
+    </nav>
+  </header>
+
+  <main>
+    <section class="pagina1" id="inicio">
+      <div class="inicio">
+        <p class="selo">Especial de Natal</p>
+        <h1>Chocotones <em>Artesanais</em></h1>
+        <p class="subtitulo">Massa macia e recheios cremosos que transformam o Natal em um momento ainda mais especial.</p>
+      </div>
+    </section>
+
+    <section class="secao" id="sabores">
+      <h2 class="titulo-secao">Escolha o seu sabor</h2>
+      <p class="intro-secao">Cinco sabores, dois tamanhos. Toque no tamanho para ver o preço.</p>
+      <div class="grade-sabores" id="gradeSabores"></div>
+    </section>
+
+    <section class="secao secao-escura" id="encomendas">
+      <h2 class="titulo-secao">Encomendas de Natal</h2>
+      <p class="intro-secao">Agenda já aberta!</p>
+      <ul class="regras">
+        <li>
+          <strong>Até 20/12</strong>
+          <span>Estamos recebendo encomendas até esta data.</span>
+        </li>
+        <li>
+          <strong>50% de entrada</strong>
+          <span>O pedido é confirmado mediante 50% do pagamento.</span>
+        </li>
+        <li>
+          <strong>Formas de pagamento</strong>
+          <span>Aceitamos Pix e cartão de crédito.</span>
+        </li>
+      </ul>
+      <a href="#" class="botao botao-ouro" id="botaoGeral" target="_blank" rel="noopener">Garanta já o seu</a>
+    </section>
+  </main>
+
+  <footer class="rodape" id="contato">
+    <p class="marca">Doce Áurea <small>Gourmet</small></p>
+    <p>Doces artesanais feitos com muito amor.</p>
+    <a href="#" class="botao botao-claro" id="botaoRodape" target="_blank" rel="noopener">Fale conosco no WhatsApp</a>
+  </footer>
+
+   <div class="carrinho-fundo" id="carrinhoFundo"></div>
+<aside class="carrinho" id="carrinho" aria-label="Carrinho de compras" aria-hidden="true">
+  <div class="carrinho-topo">
+    <h2>Seu pedido</h2>
+    <button type="button" class="carrinho-fechar" id="carrinhoFechar" aria-label="Fechar carrinho">&times;</button>
+  </div>
+  <ul class="carrinho-itens" id="carrinhoItens"></ul>
+  <div class="carrinho-rodape">
+    <p class="carrinho-total">Total <strong id="carrinhoTotal">R$ 0,00</strong></p>
+    <p class="carrinho-aviso">Pedido confirmado mediante 50% do pagamento (Pix ou cartão).</p>
+    <a href="#" class="botao botao-ouro" id="carrinhoFinalizar" target="_blank" rel="noopener">Finalizar no WhatsApp</a>
+  </div>
+</aside>
+
+  <script src="script.js"></script>
+</body>
+</html>
