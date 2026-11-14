@@ -5,31 +5,31 @@ const sabores = [
   {
     nome: "Tradicional",
     foto: "fotos/tradicional.jpeg",
-    descricao: "Massa macia com gotas de chocolate, cobertura de chocolate e granulado.",
+    descricao: "Massa macia com gotas e cobertura de chocolate.",
     precos: { "200g": 20, "500g": 35 }
   },
   {
     nome: "Ninho Trufado",
     foto: "fotos/ninho.jpeg",
-    descricao: "Massa com gotas de chocolate, recheio trufado de leite Ninho e cobertura de chocolate branco.",
+    descricao: "Massa macia com gotas de chocolate, recheado com creme de Ninho trufado e cobertura de chocolate branco.",
     precos: { "200g": 27, "500g": 46 }
   },
   {
     nome: "Nutella Trufado",
     foto: "fotos/nutella.jpeg",
-    descricao: "Recheio cremoso e generoso de Nutella, com cobertura de avelã e chocolate.",
+    descricao: "Massa macia com gotas de chocolate, recheado de Nutella e cobertura de avelã.",
     precos: { "200g": 28, "500g": 50 }
   },
   {
     nome: "Pistache",
     foto: "fotos/pistache.jpeg",
-    descricao: "Cobertura de chocolate finalizada com pistache em pedaços.",
+    descricao: "Massa macia com gotas de chocolate, recheado de creme de pistache e cobertura de chocolate com pedaços de pistache.",
     precos: { "200g": 32, "500g": 65 }
   },
   {
     nome: "Kinder Bueno",
     foto: "fotos/kinder.jpeg",
-    descricao: "Cobertura cremosa de chocolate branco com pedaços de Kinder Bueno.",
+    descricao: "Massa macia com gotas de chocolate, recheado com creme de Kinder White e cobertura de chocolate branco com pedaços de Kinder Bueno",
     precos: { "200g": 32, "500g": 65 }
   }
 ];
